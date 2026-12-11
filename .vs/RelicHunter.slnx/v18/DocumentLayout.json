@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\levels\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levels\\levelmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\entities\\states\\entitydeathstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entities\\states\\entitydeathstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\entities\\statemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entities\\statemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\gamestates\\gamestates\\playingstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamestates\\gamestates\\playingstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\audio\\entityaudioplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\audio\\entityaudioplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\audio\\backgroundmusicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\audio\\backgroundmusicmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E0D3A7-19C5-40BE-F11E-E5A32DC37A5D}|Assembly-CSharp-Editor.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\editor\\reliccreatorwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74E0D3A7-19C5-40BE-F11E-E5A32DC37A5D}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\scripts\\editor\\reliccreatorwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\ui\\pausemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\pausemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LevelManager.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Levels\\LevelManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Levels\\LevelManager.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Levels\\LevelManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Levels\\LevelManager.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvyUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:32:53.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EntityDeathState.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\States\\EntityDeathState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entities\\States\\EntityDeathState.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\States\\EntityDeathState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entities\\States\\EntityDeathState.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwDUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:25:12.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StateMachine.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\StateMachine.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entities\\StateMachine.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\StateMachine.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entities\\StateMachine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:25:04.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayingState.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\GameStates\\GameStates\\PlayingState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameStates\\GameStates\\PlayingState.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\GameStates\\GameStates\\PlayingState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameStates\\GameStates\\PlayingState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T00:24:52.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EntityAudioPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Audio\\EntityAudioPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Audio\\EntityAudioPlayer.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Audio\\EntityAudioPlayer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Audio\\EntityAudioPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T23:28:44.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BackgroundMusicManager.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Audio\\BackgroundMusicManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Audio\\BackgroundMusicManager.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Audio\\BackgroundMusicManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Audio\\BackgroundMusicManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T23:22:59.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RelicCreatorWindow.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Editor\\RelicCreatorWindow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Editor\\RelicCreatorWindow.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Editor\\RelicCreatorWindow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Editor\\RelicCreatorWindow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T22:52:07.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PauseMenu.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\UI\\PauseMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\PauseMenu.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\UI\\PauseMenu.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\PauseMenu.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T22:27:49.6Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

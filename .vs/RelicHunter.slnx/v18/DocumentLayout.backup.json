@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\entities\\entityattackcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entities\\entityattackcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\entities\\enemies\\statemachine\\enemyidlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entities\\enemies\\statemachine\\enemyidlestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\entities\\states\\entityattackstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entities\\states\\entityattackstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\zakkn\\onedrive\\documents\\coding\\unity\\relichunter\\assets\\scripts\\entities\\enemies\\statemachine\\enemymovestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entities\\enemies\\statemachine\\enemymovestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EntityAttackState.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\States\\EntityAttackState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entities\\States\\EntityAttackState.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\States\\EntityAttackState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entities\\States\\EntityAttackState.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T02:22:22.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EntityAttackComponent.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\EntityAttackComponent.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entities\\EntityAttackComponent.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\EntityAttackComponent.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entities\\EntityAttackComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T02:21:42.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnemyIdleState.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\Enemies\\StateMachine\\EnemyIdleState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entities\\Enemies\\StateMachine\\EnemyIdleState.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\Enemies\\StateMachine\\EnemyIdleState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entities\\Enemies\\StateMachine\\EnemyIdleState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T02:12:18.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnemyMoveState.cs",
+              "DocumentMoniker": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\Enemies\\StateMachine\\EnemyMoveState.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entities\\Enemies\\StateMachine\\EnemyMoveState.cs",
+              "ToolTip": "C:\\Users\\zakkn\\OneDrive\\Documents\\Coding\\Unity\\RelicHunter\\Assets\\Scripts\\Entities\\Enemies\\StateMachine\\EnemyMoveState.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entities\\Enemies\\StateMachine\\EnemyMoveState.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwCkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T18:31:58.546Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
